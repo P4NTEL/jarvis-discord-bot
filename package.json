@@ -1,0 +1,22 @@
+{
+  "name": "jarvis-discord-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that joins your voice channel and speaks your messages",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node main.js"
+  },
+  "author": "P4NTEL",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.0",
+    "@snazzah/davey": "^0.1.6",
+    "discord.js": "^14.22.0",
+    "dotenv": "^17.2.1",
+    "openai": "^5.13.1"
+  },
+  "keywords": [],
+  "private": true
+}
